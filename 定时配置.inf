@@ -1,0 +1,4 @@
+[Schedule]
+Days=6,7,8
+Times=10,11,12
+CheckInterval=1

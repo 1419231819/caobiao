@@ -1,0 +1,6 @@
+[Email]
+SmtpServer=smtp.exmail.qq.com
+Port=25
+FromEmail=zhiqiang_ding@jtong.com
+Password=u/BUPop+GP8=
+ToEmail=zhiqiang_ding@jtong.com
